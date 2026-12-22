@@ -1,0 +1,9 @@
+* kilohinta
+
+A small library to compare grocery offers by price per kilo (EUR/kg)
+
+|---------+------------------------------------------------------------|
+| source  | git:https://github.com/kahvitarjous/kilohinta-cl.git      |
+| commit  | 0000000                                                    |
+| systems | kilohinta                                                 |
+|---------+------------------------------------------------------------|
